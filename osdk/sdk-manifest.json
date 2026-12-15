@@ -1,0 +1,90 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isco-921-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsco9211",
+  "ontologySha256": "8f91cd403e803317c741843a5a7aaa02bcabdc635055bc691619d58d8cab7a7c",
+  "ontologyMetadataSha256": "997cc4a48582cfc7bdc6a0acf0ce51d79ebce8f3903cc5cfe8a67944b5dce32b",
+  "sdkTreeSha256": "5b2a57dc20036cc83842bd033de1cdbff36581f97d2927c48fcafc3093f62709",
+  "fileCount": 20,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "366183e1c2ca276b3459d947dea25e22a9befba5de5b45f94dc1441014857f42"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "f37131d1db400af666bf036ac20e2fab3712036e6a6444e1d2279f2ea0e2fec7"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "33eb22273c94334a9a67ec94e6ebf3ec815707bcd724ae0336b75570cec225b0"
+    },
+    {
+      "path": "sdk/ontology/actions/approveHeavyEquipmentProximity.ts",
+      "sha256": "fb6eaf0f8b9c17c729737fefcb9a217e86c5305cff48e0747300ea4abd0fea92"
+    },
+    {
+      "path": "sdk/ontology/actions/approveWaterSourceTreatment.ts",
+      "sha256": "802c8133ede7017f4fbe97eef542841c7230292a47f27b98890bb361fb5e8686"
+    },
+    {
+      "path": "sdk/ontology/actions/commitGovernorDecision.ts",
+      "sha256": "1f577448f8d67dc40f19475b8a57db07cc7dbb318afd86b29969e7e40a14d4d2"
+    },
+    {
+      "path": "sdk/ontology/actions/holdGovernorDecision.ts",
+      "sha256": "e1c9d9cdb37a65d0a4332c595e4f848338d84eef4abe41c5e21d655df2402ac6"
+    },
+    {
+      "path": "sdk/ontology/actions/initiateWorkSession.ts",
+      "sha256": "49e6857f4707f74525b143a9e7b5125baeb60ddb354df1a2d15c31da8bedf31b"
+    },
+    {
+      "path": "sdk/ontology/actions/registerLabourer.ts",
+      "sha256": "5c246194f3deaab4b774f8f89597a03873928d04795d39da2f21681193ee3928"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "371aa936ba72594c62b08971f2dcc0307f3a59560ca55f0f839afcc3df4cbaf1"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "d0ebbead1b5a79c260e4fa2fd49f8e302e8ef9efebe3961e63ec23b92279d8e4"
+    },
+    {
+      "path": "sdk/ontology/objects/AuditLedgerEntry.ts",
+      "sha256": "4bacac6391d0eeb2f08513c18c3b7b0da06f1edbe164ae6be3a0c58c20959740"
+    },
+    {
+      "path": "sdk/ontology/objects/CropFarmLabourer.ts",
+      "sha256": "b715146c4f493733731d1c485a5e773a7009e2584fa710c646f86dec12f88bd3"
+    },
+    {
+      "path": "sdk/ontology/objects/CropField.ts",
+      "sha256": "e3407cd3129aa67768f3d0679cdc7e79e07a76911f2173e3f1cfe8cefa3d9887"
+    },
+    {
+      "path": "sdk/ontology/objects/EquipmentApproval.ts",
+      "sha256": "c954f84d3ffad7d07263cba37c1d0c98dfba5bd7cb53872573d43ccd22e6f763"
+    },
+    {
+      "path": "sdk/ontology/objects/FieldWorkSession.ts",
+      "sha256": "612fca687bb531e085feedda4f7ce856b9e12a50a746990025a0d5ce8fe74fd9"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernorDecision.ts",
+      "sha256": "3d7cc02f9636eeef64ff2b89d5149eccee0795fe859d7aaf4485924cca34e48c"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
